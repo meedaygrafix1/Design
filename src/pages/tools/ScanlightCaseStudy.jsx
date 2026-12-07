@@ -68,8 +68,15 @@ export default function ScanlightCaseStudy({ tool }) {
                     I built a browser tool that turns photos into LED walls, halftone print, dither, ASCII and old CRT screens,
                     still or looping. It all runs on your own device, so nothing gets uploaded anywhere.
                 </p>
-                {tool.url && (
-                    <a className="sl-text-link" href={tool.url} target="_blank" rel="noopener noreferrer">Open Scanlight <ArrowUpRight size={17} aria-hidden="true" /></a>
+                {(tool.url || tool.pluginUrl) && (
+                    <div className="sl-link-row">
+                        {tool.url && (
+                            <a className="sl-text-link" href={tool.url} target="_blank" rel="noopener noreferrer">Open Scanlight <ArrowUpRight size={17} aria-hidden="true" /></a>
+                        )}
+                        {tool.pluginUrl && (
+                            <a className="sl-text-link" href={tool.pluginUrl} target="_blank" rel="noopener noreferrer">Get the Figma plugin <ArrowUpRight size={17} aria-hidden="true" /></a>
+                        )}
+                    </div>
                 )}
                 <div className="sl-hero-media">
                     <video
@@ -175,6 +182,13 @@ export default function ScanlightCaseStudy({ tool }) {
                 </ul>
                 <h3>Straight into Figma</h3>
                 <p>I also built a Figma plugin that runs the same engine and inspector. Select a shape, pick a look, and apply it as a fill, a new layer or editable vectors. Each result remembers its original pixels and settings, so when you select it later it opens exactly how you left it. Apply again and it updates in place instead of stacking copies on top of each other. Changed your mind? Restore original brings back the untouched image.</p>
+                <figure className="sl-shot">
+                    <img src="/scanlight/figma-plugin.webp" alt="Scanlight for Figma cover: a selected orb layer split down the middle, the source on the left and the Red Signal LED version on the right, beside a list of the six effects" width="930" height="520" loading="lazy" decoding="async" />
+                    <figcaption>The plugin's Figma Community cover. The same Red Signal look, applied to a selected layer.</figcaption>
+                </figure>
+                {tool.pluginUrl && (
+                    <a className="sl-text-link" href={tool.pluginUrl} target="_blank" rel="noopener noreferrer">Install it from Figma Community <ArrowUpRight size={17} aria-hidden="true" /></a>
+                )}
             </section>
 
             <section id="sl-details" className="sl-section">
@@ -206,9 +220,14 @@ export default function ScanlightCaseStudy({ tool }) {
                     <li>Saving your own presets</li>
                     <li>A board for putting one look on a whole batch of images and exporting them as a ZIP. I've actually built this one already. It's switched off while I polish the single-image flow.</li>
                 </ul>
-                {tool.url && (
-                    <a className="sl-primary-link" href={tool.url} target="_blank" rel="noopener noreferrer">Try Scanlight <ArrowUpRight size={18} aria-hidden="true" /></a>
-                )}
+                <div className="sl-link-row">
+                    {tool.url && (
+                        <a className="sl-primary-link" href={tool.url} target="_blank" rel="noopener noreferrer">Try Scanlight <ArrowUpRight size={18} aria-hidden="true" /></a>
+                    )}
+                    {tool.pluginUrl && (
+                        <a className="sl-secondary-link" href={tool.pluginUrl} target="_blank" rel="noopener noreferrer">Get the Figma plugin <ArrowUpRight size={18} aria-hidden="true" /></a>
+                    )}
+                </div>
             </section>
         </main>
         <Footer />

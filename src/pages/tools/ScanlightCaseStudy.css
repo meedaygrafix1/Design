@@ -18,8 +18,16 @@ body.dark .sl-page.case-study-page {
   border: 1px solid var(--border-color);
 }
 
+.sl-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.75rem;
+}
+
 .sl-text-link,
-.sl-primary-link {
+.sl-primary-link,
+.sl-secondary-link {
   display: inline-flex;
   align-items: center;
   gap: .6rem;
@@ -44,6 +52,18 @@ body.dark .sl-page.case-study-page {
 .sl-primary-link:hover { color: #fff; background: #26262b; }
 body.dark .sl-primary-link { background: #fff; color: var(--sl-ink); }
 body.dark .sl-primary-link:hover { background: #ececef; color: var(--sl-ink); }
+
+.sl-secondary-link {
+  margin-top: 2rem;
+  padding: .85rem 1.35rem;
+  border-radius: 50px;
+  color: var(--sl-ink);
+  border: 1px solid currentColor;
+}
+
+.sl-secondary-link:hover { color: var(--sl-ink); background: rgba(0, 0, 0, .05); }
+body.dark .sl-secondary-link { color: #fff; }
+body.dark .sl-secondary-link:hover { color: #fff; background: rgba(255, 255, 255, .08); }
 
 .sl-link {
   color: var(--case-accent);

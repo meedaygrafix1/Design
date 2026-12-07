@@ -62,6 +62,7 @@ export const tools = [
         status: 'live',
         date: '2026-11',
         url: 'https://scanlight-six.vercel.app/',
+        pluginUrl: 'https://www.figma.com/community/plugin/1703437913543771780/scanlight',
         // Homepage card
         industry: 'Web App · Creative Tool',
         showcase: {
