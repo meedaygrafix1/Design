@@ -6,6 +6,7 @@ import useReducedMotionPreference from '../hooks/useReducedMotionPreference';
 import Hero from '../components/Hero';
 import ProjectCard from '../components/ProjectCard';
 import DesignCarousel from '../components/DesignCarousel';
+import StickerBoard from '../components/StickerBoard';
 import { Helmet } from 'react-helmet-async';
 import { ArrowUpRight, Quote } from 'lucide-react';
 import Footer from '../components/Footer';
@@ -177,6 +178,15 @@ function Home() {
                             </div>
                         ))}
                     </div>
+                </section>
+
+                {/* Sticker wall: a bit of personality */}
+                <section className="container section-padding" aria-labelledby="stickers-title">
+                    <div style={{ marginBottom: '2.5rem', textAlign: 'center' }}>
+                        <p className="text-muted" style={{ marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontSize: '0.8rem' }}>Off the clock</p>
+                        <h2 id="stickers-title">Stuck on my laptop</h2>
+                    </div>
+                    <StickerBoard />
                 </section>
             </main>
 
